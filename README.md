@@ -78,6 +78,8 @@ code/
 
 The **CephaAdoAdu46** and **CephaAdoAdu201** benchmarks contain a combined total of **2,950** multi-center lateral cephalograms from adolescent and adult patients. They provide **46** and **201** annotated landmarks per image, respectively. Both datasets have been released for **non-commercial academic research by application**.
 
+> **Earlier Benchmark (MICCAI 2024):** For our earlier 10-landmark **CephAdoAdu** dataset, please refer to our MICCAI 2024 work **CeLDA** ([GitHub repository](https://github.com/ShanghaiTech-IMPACT/CeLDA), [MICCAI 2024 paper](https://arxiv.org/abs/2406.12577), [project page](https://shanghaitech-impact.github.io/CeLDA/)) and the [IMPACT Lab dataset page](https://shanghaitech-impact.github.io/dataset/).
+
 ### Access
 
 **Release status: Released — access applications are open.** The datasets are available for **non-commercial academic research only**. To request access:
